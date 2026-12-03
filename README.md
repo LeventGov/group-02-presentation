@@ -16,6 +16,16 @@ Coaching update of **4 December 2026**: eleven animated slides about our self-ho
 
 </div>
 
+> [!IMPORTANT]
+> **This is a copy.** The presentation comes from our team's project repository,
+> `howest-ti-sep/group-02-netlify-clone` (private), where we build it for a **school assignment** at Howest.
+> This public copy was made on 3 December 2026 so that our platform has a repository to clone and deploy.
+> It contains only the presentation, not the source code of the platform.
+>
+> **Team (Group 02):** [@jonas-lesage](https://github.com/jonas-lesage) ·
+> [@LeventGov](https://github.com/LeventGov) · [@SeasonThapa](https://github.com/SeasonThapa) ·
+> [@victoria-ghoos](https://github.com/victoria-ghoos)
+
 ---
 
 ## Contents
@@ -43,6 +53,17 @@ This repository holds our coaching presentation as a plain static website. That 
 | **The demo** | A public repository that our platform clones and deploys, so the slides are served by the product they describe |
 
 ## Team
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/jonas-lesage"><img src="https://www.gitskins.com/api/section/hero?username=jonas-lesage&theme=github-dark&style=aura" alt="Jonas Lesage on GitHub" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/LeventGov"><img src="https://www.gitskins.com/api/section/hero?username=LeventGov&theme=github-dark&style=aura" alt="Levent Govaerts on GitHub" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/SeasonThapa"><img src="https://www.gitskins.com/api/section/hero?username=SeasonThapa&theme=github-dark&style=aura" alt="Season Thapa on GitHub" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/victoria-ghoos"><img src="https://www.gitskins.com/api/section/hero?username=victoria-ghoos&theme=github-dark&style=aura" alt="Victoria Ghoos on GitHub" width="100%"></a></td>
+  </tr>
+</table>
 
 | Member | GitHub | Bachelor thesis question |
 | --- | --- | --- |
@@ -161,6 +182,8 @@ Because `index.html` is in the root, the project needs no build command and no o
 | [GSAP 3.12.5](https://gsap.com) | [GreenSock standard license](https://gsap.com/standard-license) |
 | [Inter](https://github.com/rsms/inter) | [SIL Open Font License](assets/fonts/OFL-Inter.txt) |
 | [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) | [SIL Open Font License](assets/fonts/OFL-JetBrainsMono.txt) |
+
+The team cards are generated live by [GitSkins](https://www.gitskins.com/) from public GitHub profile data.
 
 <div align="center">
 
