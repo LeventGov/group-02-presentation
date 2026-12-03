@@ -6,7 +6,7 @@
 
 Coaching update of **4 December 2026**: eleven animated slides about our self-hosted deployment platform.
 
-<img src="docs/stats.svg" alt="11 slides, HTML with CSS and JavaScript, GSAP 3.12.5, no build step, works offline" width="800">
+<img src="docs/stats.svg" alt="11 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline" width="800">
 
 <img src="docs/preview.jpg" alt="Slide 2, From Git to live: the platform clones, builds and checks; version 1 stays live when version 2 fails" width="800">
 
