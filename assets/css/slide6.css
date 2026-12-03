@@ -1,0 +1,75 @@
+/* slide 6: why a queue and a worker: without and with queue, a belt (the queue) and a 3D printer (the build) */
+.s6q{justify-content:flex-start;padding-bottom:calc(var(--u)*7)}
+.s6q h1{font-size:calc(var(--u)*3.4)}
+.s6q .race{display:flex;flex-direction:column;gap:calc(var(--u)*1);margin-top:calc(var(--u)*2.4)}
+.s6q .way{display:grid;grid-template-columns:calc(var(--u)*15) auto minmax(0,1fr);align-items:center;gap:calc(var(--u)*1.2);min-height:calc(var(--u)*4);font-size:var(--fs-md)}
+.s6q .way>b{font-weight:500;color:var(--color-on-dark-2)}
+.s6q .go{padding:.35em .9em;border-radius:var(--radius);background:var(--color-teal-light);color:var(--color-navy);font-weight:500}
+.s6q .wait{display:flex;align-items:center;gap:calc(var(--u)*1.2)}
+.s6q .track{position:relative;flex:1;height:calc(var(--u)*.6);min-height:0;border-radius:99px;background:var(--color-navy-line);overflow:hidden}
+.s6q .track i{display:block;height:100%;background:#94A3B8;transform-origin:0 50%}
+.s6q .long{white-space:nowrap;color:var(--color-on-dark-2)}
+.s6q .user{position:relative;flex:none;width:calc(var(--u)*3.6);height:calc(var(--u)*3.6)}
+.s6q .user svg{display:block;width:100%;height:100%}
+.s6q .user .shut,.s6q .user[data-sleep="1"] .awake{display:none}
+.s6q .user[data-sleep="1"] .shut{display:inline}
+.s6q .answer{display:flex;align-items:center;gap:calc(var(--u)*1.2)}
+.s6q .short{width:calc(var(--u)*6);height:calc(var(--u)*.6);border-radius:99px;background:var(--color-teal-light);transform-origin:0 50%}
+.s6q .code{padding:.3em .8em;border:2px solid var(--color-teal-light);border-radius:99px;color:var(--color-teal-light);white-space:nowrap}
+
+.s6q .floor{display:grid;grid-template-columns:minmax(0,1fr) calc(var(--u)*21) calc(var(--u)*15);align-items:end;margin-top:calc(var(--u)*2)}
+.s6q .queue,.s6q .maker{display:flex;flex-direction:column;justify-content:flex-end}
+.s6q .parcels{display:flex;justify-content:flex-end;gap:calc(var(--u)*1.6);padding-right:calc(var(--u)*1.6)}
+.s6q .parcel{display:flex;align-items:center;justify-content:center;width:calc(var(--u)*6);height:calc(var(--u)*5);border:2px solid var(--color-teal-light);border-radius:var(--radius);
+  background:linear-gradient(90deg,transparent 42%,var(--color-navy-3) 42% 58%,transparent 58%) var(--color-navy-2);font-size:var(--fs-md);font-weight:500}
+.s6q .band{height:calc(var(--u)*1.8);border:2px solid var(--color-navy-line);border-radius:99px;
+  background:repeating-linear-gradient(90deg,var(--color-navy-line) 0 calc(var(--u)*.5),var(--color-navy) calc(var(--u)*.5) calc(var(--u)*2.5))}
+.s6q .cap{margin-top:calc(var(--u)*.8);min-height:1.5em;text-align:center;font-size:var(--fs-sm);color:var(--color-on-dark-2);white-space:nowrap}
+.s6q .machine{padding:calc(var(--u)*.9);border:2px solid var(--color-navy-line);border-radius:calc(var(--u)*.9);background:var(--color-navy-2)}
+.s6q .chamber{position:relative;height:calc(var(--u)*10);border-radius:var(--radius);background:var(--color-navy);overflow:hidden}
+.s6q .page,.s6q .sheet{display:flex;flex-direction:column;gap:calc(var(--u)*.45);width:calc(var(--u)*10);height:calc(var(--u)*7.6);padding:calc(var(--u)*.6);border-radius:var(--radius)}
+.s6q .page{position:absolute;left:50%;bottom:calc(var(--u)*.8);margin-left:calc(var(--u)*-5)}
+.s6q .page i,.s6q .sheet i{display:block;flex:1;width:auto;height:auto;border-radius:2px;background:var(--color-on-dark-2)}
+.s6q .page i:first-child,.s6q .sheet i:first-child{flex:.7;background:var(--color-teal-light)}
+.s6q .page i:nth-child(2),.s6q .sheet i:nth-child(2){flex:1.8}
+.s6q .page i:nth-child(4),.s6q .sheet i:nth-child(4){width:70%}
+.s6q .nozzle{position:absolute;z-index:1;left:0;right:0;top:0;height:2px;background:var(--color-navy-line)}
+.s6q .nozzle i{position:absolute;left:50%;top:0;width:calc(var(--u)*1.8);height:calc(var(--u)*1.1);margin-left:calc(var(--u)*-.9);border-radius:0 0 4px 4px;background:var(--color-teal-light)}
+.s6q .meter{display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*.8);margin-top:calc(var(--u)*.7);font-size:var(--fs-md)}
+.s6q .meter svg{width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);transform:rotate(-90deg)}
+.s6q .meter circle{fill:none;stroke-width:6;stroke:var(--color-navy-line)}
+.s6q .meter .fill{stroke:var(--color-teal-light);stroke-dasharray:100}
+.s6q .spot{align-self:stretch}
+.s6q .note{margin:auto 0 0;text-align:center;font-size:var(--fs-lg)}
+.scene.dark.s6q>.sheet,.scene.dark.s6q>.zz,.scene.dark.s6q>.puff{position:absolute;z-index:4;left:0;top:0;visibility:hidden;opacity:0}
+.scene.dark.s6q>.sheet{background:var(--color-navy-2);border:2px solid var(--color-teal-light)}
+.scene.dark.s6q>.zz{font-size:var(--fs-lg);color:var(--color-on-dark-2)}
+.scene.dark.s6q>.puff{width:calc(var(--u)*3);height:calc(var(--u)*2.2)}
+.s6q .puff svg{display:block;width:100%;height:100%;fill:none;stroke:var(--color-on-dark-2);stroke-width:2;stroke-linecap:round}
+.s6q .hk{--h:8.5}
+
+/* extra faces for this slide, on top of the fixed drawing: dozing and yawning */
+.s6q .hkr:is([data-mood="sleep"],[data-mood="yawn"]) .e-open{transform:scaleY(.16);transform-box:fill-box;transform-origin:50% 50%}
+.s6q .hkr[data-mood="sleep"] .mo-smile,.s6q .hkr[data-mood="yawn"] .mo-smile{display:none}
+.s6q .hkr[data-mood="sleep"] .mo-flat,.s6q .hkr[data-mood="yawn"] .mo-o{display:inline}
+.s6q .hkr:is([data-mood="sleep"],[data-mood="yawn"]) .r-led{fill:#94A3B8}
+
+@media (max-aspect-ratio:1/1){
+  /* own unit that also follows the height, so the stacked slide fits on phones and tablets */
+  .s6q{--u:min(2.8vw,1.45vh);--fs-sm:calc(var(--u)*.93);--fs-md:calc(var(--u)*1.05);padding-top:calc(var(--u)*9);padding-bottom:calc(var(--u)*9)}
+  .s6q h1{font-size:calc(var(--u)*2.5)}
+  .s6q .race{margin-top:auto;padding-top:calc(var(--u)*1.6);gap:calc(var(--u)*.8)}
+  .s6q .way{grid-template-columns:auto minmax(0,1fr);row-gap:calc(var(--u)*.4);font-size:var(--fs-sm)}
+  .s6q .way>b{grid-column:1/-1}
+  .s6q .user{width:calc(var(--u)*3);height:calc(var(--u)*3)}
+  .s6q .floor{grid-template-columns:minmax(0,1fr);gap:calc(var(--u)*1);margin:calc(var(--u)*1.6) 0 auto}
+  .s6q .parcel{width:calc(var(--u)*5);height:calc(var(--u)*3.6);font-size:var(--fs-sm)}
+  .s6q .maker{justify-self:center;width:calc(var(--u)*21)}
+  .s6q .chamber{height:calc(var(--u)*8.6)}
+  .s6q .page{height:calc(var(--u)*6.6)}
+  .s6q .meter{font-size:var(--fs-sm);margin-top:calc(var(--u)*.4)}
+  .s6q .cap{margin-top:calc(var(--u)*.4)}
+  .s6q .spot{display:none}
+  .s6q .note{margin:0;font-size:var(--fs-sm)}
+  .s6q .hk{--h:4;left:auto;right:calc(var(--u)*5);top:calc(var(--u)*3.5);bottom:auto}
+}

@@ -1,0 +1,44 @@
+/* slide 8: a jigsaw of four parts that becomes a live website */
+.s8p{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:calc(var(--u)*7)}
+.s8p h1{font-size:calc(var(--u)*3.1)}
+.s8p .when{display:inline-grid;margin-top:calc(var(--u)*1.1);padding:.35em 1em;border-radius:99px;background:var(--color-navy);color:#fff;
+  font-size:var(--fs-md);text-transform:uppercase;letter-spacing:.06em}
+.s8p .when span{grid-area:1/1}
+.s8p .stage8{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%}
+.s8p .board{width:calc(var(--u)*42);height:calc(var(--u)*26.25);overflow:visible}
+.s8p .p8frame{fill:none;stroke:#94A3B8;stroke-width:3;stroke-dasharray:12 12}
+.s8p .p8back.p8k0{fill:#0F766E}
+.s8p .p8back.p8k1{fill:#155E75}
+.s8p .p8back.p8k2{fill:#1E3A5F}
+.s8p .p8back.p8k3{fill:#B4530F}
+.s8p .p8piece{filter:drop-shadow(0 6px 8px rgba(15,23,42,.18))}
+.s8p .board.done{filter:drop-shadow(0 8px 14px rgba(15,23,42,.16))}
+.s8p .board.done .p8piece{filter:none}
+/* the first piece shows the whole picture underneath, so no hairlines are left between the quarters */
+.s8p .board.done .p8piece:first-of-type>g[clip-path]{clip-path:none}
+.s8p .board.done .p8piece~.p8piece>g[clip-path]{display:none}
+.s8p .p8edge{fill:none;stroke:#fff;stroke-width:3}
+.s8p .p8name{fill:#fff;font:600 40px var(--font-sans);text-anchor:middle}
+.s8p .p8tag rect{fill:#0F3B3F}
+.s8p .p8tag text{fill:#fff;font:500 22px var(--font-mono);text-anchor:middle}
+.s8p .p8flash{fill:#fff;pointer-events:none}
+#p8pic .p8url{fill:#0F3B3F;font:500 26px var(--font-mono)}
+#p8pic .p8hello{fill:#0F172A;font:700 84px var(--font-sans);letter-spacing:-.03em;text-anchor:middle}
+#p8pic .p8live,#p8badpic .p8live{fill:#fff;font:600 24px var(--font-sans);text-anchor:middle}
+#p8badpic .p8url{fill:#64748B;font:500 26px var(--font-mono)}
+#p8badpic .p8oops{fill:#475569;font:700 60px var(--font-sans);letter-spacing:-.02em;text-anchor:middle}
+.s8p .p8pow path{fill:#FBBF24;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.s8p .note{margin:0;font-size:var(--fs-lg)}
+.s8p .note b{font-weight:600;color:var(--color-accent)}
+.s8p .hk{--h:8.5}
+
+@media (max-aspect-ratio:1/1){
+  .s8p{padding-top:calc(var(--u)*8);padding-bottom:calc(var(--u)*9)}
+  .s8p h1{font-size:calc(var(--u)*2.5)}
+  .s8p .when{font-size:var(--fs-sm)}
+  /* the board takes what is left between title and note; the svg keeps its shape */
+  .s8p .stage8{position:relative}
+  .s8p .board{position:absolute;left:50%;top:50%;translate:-50% -50%;width:calc(var(--u)*27);height:min(calc(var(--u)*16.9),calc(100% - var(--u)*3))}
+  .s8p .note{font-size:var(--fs-sm)}
+  .s8p .hk{--h:4;left:auto;right:calc(var(--u)*5);top:calc(var(--u)*3.5);bottom:auto}
+}

@@ -1,0 +1,48 @@
+/* slide 9: a hostile build in a boxing ring, a score card per round */
+.s9b{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:calc(var(--u)*7)}
+.s9b h1{font-size:calc(var(--u)*3.1)}
+.s9b .stage9{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%;margin-top:calc(var(--u)*3)}
+.s9b .board{width:calc(var(--u)*60);height:calc(var(--u)*31.2);overflow:visible}
+.s9b .board text{text-anchor:middle;font-family:var(--font-sans);font-weight:600}
+.s9b .p9mat{fill:#1E3A5F;stroke:#64748B;stroke-width:3}
+.s9b .p9rope{fill:none;stroke:#E2E8F0;stroke-width:8;stroke-linecap:round}
+.s9b .p9r1{stroke-opacity:.8}
+.s9b .p9post{stroke:#94A3B8;stroke-width:16;stroke-linecap:round}
+.s9b .p9cap{fill:#E0483E}
+.s9b .p9cap.blue{fill:#2563EB}
+.s9b .p9gone{fill:none;stroke:#64748B;stroke-width:3;stroke-dasharray:12 12}
+.s9b .p9out rect{fill:#1E293B;stroke:#64748B;stroke-width:3}
+.s9b .board .p9out text{fill:#F8FAFC;font:500 17px var(--font-mono)}
+.s9b .p9win{fill:#fff;stroke:#2DD4BF;stroke-width:3}
+.s9b .p9bar{stroke:#CBD5E1;stroke-width:2}
+.s9b .board .p9hello{fill:#0F172A;font-size:27px}
+.s9b .p9lamp{fill:#4ADE80}
+.s9b .board .p9on{fill:#fff;font-size:18px}
+.s9b .board .p9tag{fill:#fff;font:500 21px var(--font-mono)}
+.s9b .p9hit path,.s9b .p9pow path{fill:#FBBF24;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.s9b .board .p9meter{fill:#F8FAFC;font:500 30px var(--font-mono);stroke:#0F172A;stroke-width:9;stroke-linejoin:round;paint-order:stroke}
+.s9b .p9track{fill:#1E293B;stroke:#94A3B8;stroke-width:3}
+.s9b .p9fill{fill:#F2813A}
+.s9b .board .p9ko text{fill:#FBBF24;font-size:96px;stroke:#0F172A;stroke-width:10;paint-order:stroke}
+.s9b .board .p9ko .p9oom{fill:#fff;font:500 30px var(--font-mono)}
+.s9b .p9bell path,.s9b .p9bell circle{fill:#FBBF24;stroke:#F8FAFC;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.s9b .board .p9bell text{fill:#CBD5E1;font:500 22px var(--font-mono)}
+.s9b .p9round rect{fill:#E0483E;stroke:#fff;stroke-width:3}
+.s9b .board .p9round text{fill:#fff;font-size:31px;text-transform:uppercase;letter-spacing:.06em}
+
+.s9b .score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--u)*1);width:100%;max-width:calc(var(--u)*80);margin-bottom:calc(var(--u)*1.2)}
+.s9b .card{padding:calc(var(--u)*.7) calc(var(--u)*.8);border:1px solid var(--color-navy-line);border-radius:calc(var(--u)*.7);background:var(--color-navy-2)}
+.s9b .card small{display:block;font-size:var(--fs-xs);color:var(--color-teal-light);text-transform:uppercase;letter-spacing:.06em}
+.s9b .card b{display:block;margin-top:.25em;font-size:var(--fs-sm);font-weight:500}
+.s9b .note{margin:0;font-size:var(--fs-lg)}
+.s9b .note b{font-weight:600;color:var(--color-teal-light)}
+.s9b .hk{--h:10.25}
+
+@media (max-aspect-ratio:1/1){
+  /* own unit that also follows the height, so the stacked slide fits on phones and tablets */
+  .s9b{--u:min(2.8vw,1.55vh);--fs-xs:calc(var(--u)*.85);--fs-sm:calc(var(--u)*.98);--fs-lg:calc(var(--u)*1.25);padding-top:calc(var(--u)*9);padding-bottom:calc(var(--u)*9)}
+  .s9b h1{font-size:calc(var(--u)*2.5)}
+  .s9b .board{width:calc(var(--u)*33);height:calc(var(--u)*17.16)}
+  .s9b .score{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .s9b .hk{--h:5.65}
+}

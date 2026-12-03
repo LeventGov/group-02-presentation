@@ -1,0 +1,75 @@
+/* slide 10: the bachelor thesis as a building in cross-section */
+.s10b{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:calc(var(--u)*6)}
+.s10b h1{font-size:calc(var(--u)*3.1)}
+.s10b .stage10{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%;margin-top:calc(var(--u)*1.5)}
+.s10b .board{overflow:visible}
+.s10b .board.wide{width:calc(var(--u)*72);height:calc(var(--u)*36.65)}
+.s10b .board.tall{display:none}
+.s10b .board text{text-anchor:middle;font-family:var(--font-sans);font-weight:600;fill:#F8FAFC}
+.s10b .p10ground{stroke:#64748B;stroke-width:3}
+.s10b .p10block rect{fill:#334155;stroke:#94A3B8;stroke-width:3}
+.s10b .board .p10block text{font-size:20px;font-weight:500}
+.s10b .board .p10shared{fill:#94A3B8;font:500 19px var(--font-mono)}
+.s10b .p10in{fill:#1E293B;stroke:#64748B;stroke-width:3}
+.s10b .p10light{fill:#FEF3C7}
+.s10b .board .p10title{font-size:22px}
+.s10b .board .p10who{font:500 18px var(--font-mono)}
+.s10b .p10r-queue .p10title,.s10b .board .p10r-queue .p10title{fill:#2DD4BF}
+.s10b .board .p10r-iso .p10title{fill:#FB923C}
+.s10b .board .p10r-swap .p10title{fill:#4ADE80}
+.s10b .board .p10ask text{font-size:20px;font-weight:500;fill:#CBD5E1}
+.s10b .p10belt,.s10b .p10slot{stroke:#94A3B8;stroke-width:6;stroke-linecap:round}
+.s10b .p10box rect{fill:#0F766E;stroke:#F8FAFC;stroke-width:3}
+.s10b .p10box path{fill:none;stroke:#F8FAFC;stroke-width:3}
+.s10b .p10bad rect{fill:#7C3AED;stroke:#F8FAFC;stroke-width:3}
+.s10b .p10bad path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.s10b .p10cage path{fill:none;stroke:#CBD5E1;stroke-width:5;stroke-linecap:round}
+.s10b .p10lock rect{fill:#FBBF24;stroke:#0F172A;stroke-width:3}
+.s10b .p10lock path{fill:none;stroke:#FBBF24;stroke-width:5}
+.s10b .p10screen{stroke:#F8FAFC;stroke-width:3}
+.s10b .board .p10v{font:500 17px var(--font-mono)}
+.s10b .p10lever path{stroke:#CBD5E1;stroke-width:7;stroke-linecap:round}
+.s10b .p10lever circle{fill:#E0483E;stroke:#F8FAFC;stroke-width:3}
+.s10b .p10scaf path{fill:none;stroke:#94A3B8;stroke-width:4;stroke-linecap:round}
+.s10b .p10scaf rect{fill:#E7C58B;stroke:#0F172A;stroke-width:2}
+.s10b .p10mast{fill:none;stroke:#FBBF24;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+.s10b .p10rope{fill:none;stroke:#E2E8F0;stroke-width:4}
+.s10b .p10walls{fill:none;stroke:#F2813A;stroke-width:9;stroke-linejoin:round}
+.s10b .p10roof path{fill:#9A3412;stroke:#F2813A;stroke-width:7;stroke-linejoin:round}
+.s10b .board .p10mono{font:500 20px var(--font-mono);fill:#FED7AA}
+.s10b .board .p10roofask{font-size:25px}
+.s10b .p10pole{stroke:#E2E8F0;stroke-width:6;stroke-linecap:round}
+.s10b .p10cloth{fill:#12898c;stroke:#F8FAFC;stroke-width:3;stroke-linejoin:round}
+.s10b .board .p10req text{font:500 22px var(--font-mono);fill:#2DD4BF}
+.s10b .p10req path{fill:none;stroke:#2DD4BF;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.s10b .p10win{fill:#F8FAFC;stroke:#2DD4BF;stroke-width:3}
+.s10b .p10bar{stroke:#CBD5E1;stroke-width:2}
+.s10b .board .p10web text{fill:#0F172A;font-size:23px}
+.s10b .board .p10web .p10live{fill:#fff;font-size:17px}
+.s10b .p10pack rect{fill:#FBBF24;stroke:#0F172A;stroke-width:4}
+.s10b .p10pack path{fill:none;stroke:#0F172A;stroke-width:4}
+.s10b .hk{--h:7.7}
+/* the builder's tools: data-prop on the drawing, like the fixed props */
+.s10b .hkr :is(.p-key,.p-wrench,.p-clip,.p-mug,.p-rope){display:none}
+.s10b .hkr[data-prop="key"] .p-key,.s10b .hkr[data-prop="wrench"] .p-wrench,.s10b .hkr[data-prop="clip"] .p-clip,
+.s10b .hkr[data-prop="mug"] .p-mug,.s10b .hkr[data-prop="rope"] .p-rope{display:inline}
+.s10b .hkr[data-prop="gloves"] :is(.h-l,.h-r){fill:#FBBF24;r:15px}
+/* on the dark slide the dark handle of the hammer disappears: wooden handle and steel head, only on this copy */
+.s10b .hkr .p-hammer path{stroke:#E7C58B}
+.s10b .hkr .p-hammer rect{fill:#CBD5E1}
+
+@media (max-aspect-ratio:1/1){
+  /* own unit that also follows the height, so the stacked building fits on phones and tablets */
+  .s10b{--u:min(2.8vw,1.55vh);padding-top:calc(var(--u)*9);padding-bottom:calc(var(--u)*8)}
+  .s10b h1{font-size:calc(var(--u)*2.4)}
+  .s10b .board.wide{display:none}
+  .s10b .board.tall{display:block;width:calc(var(--u)*30);height:calc(var(--u)*42)}
+  .s10b .board .p10title{font-size:27px}
+  .s10b .board .p10who{font-size:22px}
+  .s10b .board .p10ask text{font-size:23px}
+  .s10b .board .p10block text{font-size:24px}
+  .s10b .board .p10shared{font-size:21px}
+  .s10b .board .p10mono{font-size:19px}
+  .s10b .board .p10roofask{font-size:23px}
+  .s10b .hk{--h:6.2}
+}

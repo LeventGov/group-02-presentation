@@ -1,0 +1,21 @@
+/* slide 11: the close, two pills in the dark */
+.s11b{justify-content:flex-start;align-items:center;text-align:center;padding-bottom:calc(var(--u)*6);overflow:hidden}
+.s11b h1{font-size:calc(var(--u)*5)}
+.s11b .stage11{flex:1;min-height:0;width:100%}
+.scene.dark.s11b>div.rain11{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.s11b .rain11 span{position:absolute;white-space:pre;font:500 calc(var(--u)*1.25)/1.3 var(--font-mono);color:#2DD4BF}
+.s11b .hk{--h:24;--k:.733}
+.scene.dark.s11b .hk::before{opacity:.45}
+.s11b .hkr .p11wink{opacity:0}
+.s11b .lab11{position:absolute;top:70%;white-space:nowrap;font:600 calc(var(--u)*2.3) var(--font-sans);visibility:hidden}
+.s11b .lab11-l{left:calc(50% - var(--u)*var(--h)*var(--k));color:#FCA5A5}
+.s11b .lab11-r{left:calc(50% + var(--u)*var(--h)*var(--k));color:#93C5FD}
+
+@media (max-aspect-ratio:1/1){
+  .s11b{--u:min(2.8vw,1.55vh);padding-top:calc(var(--u)*9);padding-bottom:calc(var(--u)*8)}
+  .s11b h1{font-size:calc(var(--u)*4)}
+  .s11b .hk{--h:18;--k:.592}
+  .s11b .lab11{top:96%;font-size:calc(var(--u)*1.8)}
+  .s11b .rain11 span{font-size:calc(var(--u)*1.5)}
+  .s11b .rain11 span:nth-child(even){display:none}
+}

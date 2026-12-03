@@ -1,0 +1,17 @@
+/* slide 4: gradual shifting */
+.s3g{justify-content:flex-start;padding-bottom:calc(var(--u)*11)}
+.s3g h1{font-size:calc(var(--u)*5.2)}
+.s3g .g-track svg{display:block;width:100%;height:auto;overflow:visible}
+.s3g .road-line,.s3g .bar{fill:var(--color-navy-line)}
+.s3g .share{fill:var(--color-teal-light)}
+.s3g .v{font:600 22px var(--font-mono)}
+.s3g .v1{fill:var(--color-on-dark)}.s3g .v2{fill:var(--color-navy)}
+.s3g .marks path{stroke:var(--color-navy-line);stroke-width:3}
+.s3g .marks text{font:500 24px var(--font-mono);fill:var(--color-on-dark-2);transition:fill .3s}
+.s3g .marks text.on{fill:var(--color-teal-light);font-weight:700}
+.s3g .g-tags span{padding:.35em .8em;border:2px dashed var(--color-navy-line);border-radius:99px;font-size:var(--fs-md);color:var(--color-on-dark-2)}
+.s3g .hk{display:none}
+.s3g .g-tags span.done{border-style:solid;border-color:var(--color-teal-light);color:var(--color-teal-light)}
+.s3g .g-track{margin-top:0}
+.s3g .g-tags{display:flex;flex-wrap:wrap;gap:calc(var(--u)*.8);margin:calc(var(--u)*1.6) 0 0}
+.s3g .g-ask{margin:calc(var(--u)*1.8) 0 0;font-size:var(--fs-lg);color:var(--color-on-dark)}

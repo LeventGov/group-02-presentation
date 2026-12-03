@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>group-02-netlify-clone · Coaching update 4 December 2026</title>
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/slide4.css" rel="stylesheet">
+<link href="assets/css/slide5.css" rel="stylesheet">
+<link href="assets/css/slide6.css" rel="stylesheet">
+<link href="assets/css/slide7.css" rel="stylesheet">
+<link href="assets/css/slide8.css" rel="stylesheet">
+<link href="assets/css/slide9.css" rel="stylesheet">
+<link href="assets/css/slide10.css" rel="stylesheet">
+<link href="assets/css/slide11.css" rel="stylesheet">
+</head>
+<body>
+<div id="stage">
+  <header id="top"><span class="brand">group-02-netlify-clone</span><span id="section-label"></span></header>
+
+  <!-- 1 · What is Netlify: code becomes a website, then the same on our own machine -->
+  <section class="scene w1 dark" id="w1" data-label="Coaching · 4 December 2026" data-pipe="" aria-label="What is Netlify: a push turns code into a website on an address ending in netlify.app. Earlier versions are kept and can be published again. Our own Netlify does this on one machine: you ask for a deployment, plain HTTP instead of TLS, platform.localhost subdomains instead of custom domains, and Node.js apps instead of serverless functions.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">What is Netlify?</h1>
+    </div>
+    <div class="show mono">
+      <div class="act"><span class="push"><span class="p-nf">push</span><span class="p-us">you ask</span></span></div>
+      <div class="frame">
+        <span class="box" aria-hidden="true"></span>
+        <span class="tagline">our own Netlify · one machine</span>
+        <div class="win web">
+          <div class="win-bar"><i></i><i></i><i></i><span class="addr"><span class="a-nf">&lt;name&gt;.netlify.app</span><span class="a-us">&lt;name&gt;-&lt;suffix&gt;.platform.localhost</span></span></div>
+          <div class="win-body"><div class="canvas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><span class="glyph">&lt;/&gt;</span></div></div>
+        </div>
+        <div class="below">
+          <div class="hist" aria-hidden="true">
+            <span class="chip c1">v1</span><span class="chip c2">v2</span>
+            <div class="mark"><span><i></i>live</span></div>
+          </div>
+          <ul class="swaps">
+            <li><span class="old">TLS<i></i></span><span class="new">HTTP</span></li>
+            <li><span class="old">custom domains<i></i></span><span class="new">*.platform.localhost</span></li>
+            <li><span class="old">functions<i></i></span><span class="new">Node.js app</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="people" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <p class="team">Group 02 — Jonas Lesage · Levent Govaerts · Season Thapa · Victoria Ghoos</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 2 · The whole flow, from Git to the live site -->
+  <section class="scene s1 dark" id="s1" data-label="The whole way" data-pipe="" aria-label="From Git to live: the platform clones, builds and checks. Version 2 fails the check, so version 1 stays live. After a fix, version 3 passes and goes live.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">From Git to live</h1>
+    </div>
+    <div class="road">
+      <div class="win git">
+        <div class="win-bar"><i></i><i></i><i></i><span class="title mono">Git</span></div>
+        <div class="win-body">
+          <span class="codebtn mono">Code</span>
+          <p class="url mono"><span class="mask"></span><b>.git</b><svg class="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg></p>
+          <div class="files" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="go" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="win plat">
+        <div class="win-bar"><i></i><i></i><i></i><span class="title mono">platform</span></div>
+        <ol class="win-body checks mono">
+      <li class="c-clone"><b aria-hidden="true"><i class="spin"></i><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>clone</li>
+      <li class="c-build"><b aria-hidden="true"><i class="spin"></i><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></b>build</li>
+      <li class="c-check"><b aria-hidden="true"><i class="spin"></i><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><svg class="no" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></b>check</li>
+        </ol>
+      </div>
+      <div class="go" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="win site">
+        <div class="win-bar"><i></i><i></i><i></i><span class="addr mono">my-site.localhost</span></div>
+        <div class="win-body">
+          <div class="vers mono">
+            <div class="ver v1"><strong>v1</strong><span class="page" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="ver v2"><i class="load" aria-hidden="true"></i><strong>v2</strong><span class="page" aria-hidden="true"><i></i><i></i><i></i></span><span class="failed">failed</span></div>
+            <div class="ver v3"><i class="load" aria-hidden="true"></i><strong>v3</strong><span class="page" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="mark"><span><i></i>live</span></div>
+          </div>
+        </div>
+      </div>
+      <span class="packet mono" aria-hidden="true"><svg class="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>.git</span>
+    </div>
+    <!-- empty line that keeps the floor Hakkochi walks on -->
+    <p class="team" aria-hidden="true">&nbsp;</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 3 · Switching versions: each deployment its own folder, one route change in Caddy -->
+  <section class="scene s2 dark" id="s2" data-label="Switching versions" data-pipe="" aria-label="One switch, never half a site: version 3 is put in its own folder next to version 1. Once it has an index.html, Caddy changes the route in one step. A request already on its way finishes on version 1, new requests go to version 3, and the version 1 folder is kept.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">One switch, never half a site</h1>
+    </div>
+    <div class="net">
+      <svg class="wires" aria-hidden="true"><path class="r1"/><path class="r3"/></svg>
+      <div class="vis">
+        <span class="who" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="lbl mono">visitors</span>
+      </div>
+      <div class="caddy">
+        <span class="lbl mono">Caddy</span>
+        <span class="sw2" aria-hidden="true"><i class="arm"></i></span>
+      </div>
+      <div class="disk mono">
+        <div class="dir d1">
+          <strong>v1/</strong>
+          <span class="lines" aria-hidden="true"><i></i><i></i></span>
+          <span class="idx">index.html</span>
+          <span class="tag t-live"><i></i>live</span>
+          <span class="tag t-kept">kept</span>
+        </div>
+        <div class="dir d3">
+          <strong>v3/</strong>
+          <span class="lines" aria-hidden="true"><i></i><i></i></span>
+          <span class="idx">index.html<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <span class="tag t-live"><i></i>live</span>
+        </div>
+      </div>
+      <div class="reqs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+    </div>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 4 · gradual shifting (Q9) -->
+  <section class="scene s3g dark" id="s3" data-label="Gradual shifting" data-pipe="hosting" aria-label="Gradual shifting, later, not built. The coach asked about it on 27 November, we researched it further and decided as a team: the MVP switches all at once, gradual shifting with Caddy is a Could. We ask the coach whether that is acceptable for the MVP. Hakkochi drives one small car along a bar: the share of traffic on version 2 goes to 10, 40 and 100 percent.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">Gradual shifting, later</h1>
+    </div>
+    <div class="g-track mono">
+      <svg viewBox="0 0 1000 250" aria-hidden="true">
+        <defs><clipPath id="s4glass"><path d="M219 4L256 9C275 15 295 27 314 40L220 37Z"/></clipPath></defs>
+        <rect class="road-line" x="0" y="150" width="1000" height="7" rx="3.5"/>
+        <rect class="bar" x="340" y="174" width="660" height="30" rx="6"/>
+        <rect class="share" x="340" y="174" width="0" height="30" rx="6"/>
+        <text class="v v1" x="988" y="196" text-anchor="end">v1</text><text class="v v2" x="350" y="196">v2</text>
+        <g class="marks"><path d="M406 208v8M604 208v8M999 208v8"/><text x="406" y="240" text-anchor="middle">10 %</text><text x="604" y="240" text-anchor="middle">40 %</text><text x="1000" y="240" text-anchor="end">100 %</text></g>
+        <g class="car"></g>
+        <g class="pal"></g>
+      </svg>
+    </div>
+    <p class="g-tags mono"><span>Coach asked 27/11</span><span>+ extra research</span><span class="done">✓ decided as a team</span></p>
+    <p class="g-ask mono">MVP: one switch. Could: gradual, with Caddy. OK for the MVP?</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 5 · the project URL is known before the build (#103) -->
+  <section class="scene s5u dark" id="s4" data-label="Build URL" data-pipe="build" aria-label="The URL is known before the build: the address of a project, for example shop-a1b2.platform.localhost, exists as soon as the project is created. The build container receives it as the variable URL, so the built site can use it for absolute links and a sitemap. There is one URL per project and no URL per deployment, because there are no deploy previews.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">The URL is known before the build</h1>
+    </div>
+    <div class="cols">
+      <div class="col p1">
+        <b class="mono"><span>1</span>Create project</b>
+        <div class="box mono"><strong class="name">shop</strong><span class="adr mono a1"><span>http://shop-a1b2</span><span>.platform.localhost</span></span></div>
+      </div>
+      <div class="col p2">
+        <b class="mono"><span>2</span>Build</b>
+        <div class="box build mono"><strong>URL=</strong><span class="slot"><span class="adr mono"><span>http://shop-a1b2</span><span>.platform.localhost</span></span></span><span class="bar" aria-hidden="true"><i></i></span></div>
+      </div>
+      <div class="col p3">
+        <b class="mono"><span>3</span>Built site</b>
+        <div class="win site mono">
+          <div class="win-bar"><i></i><i></i><i></i><span class="addr"><span>shop-a1b2</span><span>.platform.localhost</span></span></div>
+          <div class="win-body"><span class="line" aria-hidden="true"></span><span class="line" aria-hidden="true"></span><p class="uses"><span>absolute links</span><span>sitemap</span></p></div>
+        </div>
+      </div>
+    </div>
+    <p class="note mono">One URL per project. No URL per deployment: no deploy previews.</p>
+    <span class="adr mono fly" aria-hidden="true"><span>http://shop-a1b2</span><span>.platform.localhost</span></span>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 6 · queue and worker: the request gets 202 at once, the build waits on the belt -->
+  <section class="scene s6q dark" id="s5" data-label="Queue and worker" data-pipe="build" aria-label="Why a queue and a worker. Without a queue the Deploy request stays open for a build of up to 300 seconds and the visitor dozes off. With a queue the answer 202 comes back at once. Deployments wait on a belt, which is a PostgreSQL table; the first one goes into the build container, which prints the website within the 300 second limit. No extra service: same application, same database.">
+    <div>
+      <span class="eyebrow-rule"></span>
+      <h1 class="h">A build can take 300 s, so the request does not wait</h1>
+    </div>
+    <div class="race" aria-hidden="true">
+      <div class="way no">
+        <b>without queue</b>
+        <span class="go mono">Deploy</span>
+        <span class="wait"><span class="track"><i></i></span><span class="long mono">300 s</span>
+          <span class="user"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="20" r="17"/><g class="awake" fill="currentColor"><circle cx="14" cy="17" r="1.5"/><circle cx="26" cy="17" r="1.5"/><path fill="none" d="M15 27h10"/></g><g class="shut"><path d="M11 17q3 3 6 0M23 17q3 3 6 0"/><circle cx="20" cy="27" r="2.5"/></g></svg></span>
+        </span>
+      </div>
+      <div class="way yes">
+        <b>with queue</b>
+        <span class="go mono">Deploy</span>
+        <span class="answer"><span class="short"></span><span class="code mono">202 &#10003;</span></span>
+      </div>
+    </div>
+    <div class="floor" aria-hidden="true">
+      <div class="queue">
+        <div class="parcels mono"><span class="parcel k3">#3</span><span class="parcel k2">#2</span><span class="parcel k1">#1</span></div>
+        <div class="band"></div>
+        <p class="cap mono">queue = PostgreSQL table</p>
+      </div>
+      <div class="maker">
+        <div class="machine">
+          <div class="chamber"><span class="nozzle"><i></i></span><span class="page"><i></i><i></i><i></i><i></i></span></div>
+          <div class="meter mono"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="fill" cx="20" cy="20" r="16" pathLength="100"/></svg><span>300 s</span></div>
+        </div>
+        <p class="cap mono">build container</p>
+      </div>
+      <div class="spot"></div>
+    </div>
+    <p class="note">No extra service: same application, same database.</p>
+    <span class="sheet" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="zz mono" aria-hidden="true">z z</span>
+    <span class="puff" aria-hidden="true"><svg viewBox="0 0 30 22"><path d="M28 6C20 6 16 3 10 4M28 12C18 12 12 11 2 12M28 18C20 18 16 21 10 20"/></svg></span>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 7 · our own CI: four checks before our code reaches main -->
+  <section class="scene s7c dark" id="s6" data-label="Our own CI" data-pipe="" aria-label="This is the CI of our own application, the platform. It does not test the sites that users deploy. As a rocket launch: lint gives go first, then build-and-test, adapter-tests and system-test run side by side; system-test runs on pull requests. Without all four, our platform code cannot be merged into main.">
+    <div>
+      <span class="what mono">our application</span>
+      <h1 class="h">We check our own code before it reaches main</h1>
+      <p class="sub">The CI of <b>our platform</b>, not of the sites that users deploy.</p>
+    </div>
+    <div class="launch" aria-hidden="true">
+      <div class="list mono">
+        <div class="job"><i></i><span><b>lint</b><small>format &middot; warnings &middot; config</small></span><span class="st">GO</span></div>
+        <div class="side">
+          <div class="job"><i></i><span><b>build-and-test</b><small>domain &middot; architecture &middot; contract</small></span><span class="st">GO</span></div>
+          <div class="job"><i></i><span><b>adapter-tests</b><small>real PostgreSQL &middot; Caddy &middot; Docker</small></span><span class="st">GO</span></div>
+          <div class="job"><i></i><span><b>system-test</b><small>whole platform &middot; on pull requests</small></span><span class="st">GO</span></div>
+        </div>
+      </div>
+      <div class="desk"><div class="spot"></div><div class="console"><span class="button"></span></div></div>
+      <div class="sky">
+        <div class="planet mono">main<span class="merged">merged &#10003;</span></div>
+        <div class="pad"></div>
+        <div class="ship">
+          <div class="rocket"><svg viewBox="0 0 100 180">
+            <path class="flame" d="M34 156Q36 180 50 196Q64 180 66 156Z" fill="#f2813a"/>
+            <path d="M28 100L6 140V156L30 144ZM72 100L94 140V156L70 144Z" fill="#E0483E" stroke="#F8FAFC" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M50 4C74 26 76 60 74 100L70 150H30L26 100C24 60 26 26 50 4Z" fill="#F8FAFC" stroke="#0f3b3f" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M33 30Q50 22 67 30Q60 14 50 4Q40 14 33 30Z" fill="#E0483E"/>
+            <circle cx="50" cy="66" r="15" fill="#12898c" stroke="#0f3b3f" stroke-width="5"/>
+            <text x="50" y="116" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="20" font-weight="700" fill="#0f3b3f">&lt;/&gt;</text>
+            <path d="M34 150H66L62 162H38Z" fill="#64748B"/>
+          </svg></div>
+          <span class="tag mono">our platform code</span>
+        </div>
+        <div class="smoke"><i></i><i></i><i></i><i></i></div>
+        <div class="count mono"><b>3</b><b>2</b><b>1</b></div>
+        <div class="others mono"><span class="cross">&#10007;</span><svg viewBox="0 0 44 28"><rect x="1" y="1" width="30" height="20" rx="2"/><path d="M1 7h30"/><rect x="13" y="7" width="30" height="20" rx="2" fill="#0F172A"/><path d="M13 13h30"/></svg><span>users' sites:<br>not on board</span></div>
+      </div>
+    </div>
+    <p class="note">All four <b>GO</b>, or no merge.</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 8 · since 27 November: the parts work together and a website goes live -->
+  <section class="scene s8p" id="s7" data-label="Since 27 November" data-pipe="" aria-label="Since 27 November: last week the API, the worker, the build container and the proxy were loose parts. This week they work together like the pieces of a puzzle and a Hello World website goes live on its own address. A system test proves this path. A branch or tag can be deployed too.">
+    <h1 class="h">Last week: loose parts. Now: a website goes live.</h1>
+    <p class="when mono" aria-hidden="true"><span class="then">27 November</span><span class="now">this week</span></p>
+    <div class="stage8" aria-hidden="true"><svg class="board" viewBox="0 0 800 500"></svg></div>
+    <p class="note">Proven by a <b>system test</b>. A branch or tag works too.</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 9 · a hostile build in the ring: what the build container stops -->
+  <section class="scene s9b dark" id="s8" data-label="Hostile builds" data-pipe="build" aria-label="A hostile build stays in its box, shown as a boxing match against our platform. Round 1, break out: the build runs without root and finds no Docker socket and no neighbours. Round 2, copy itself: at most 256 processes and 1 CPU. Round 3, blow up: at 1 GiB of memory the build ends as OutOfMemory. The gong: every build ends after at most 300 seconds, the container is removed and the live site stays on.">
+    <div>
+      <span class="eyebrow-rule" style="margin-inline:auto"></span>
+      <h1 class="h">A hostile build stays in its box</h1>
+    </div>
+    <div class="stage9" aria-hidden="true"><svg class="board" viewBox="0 0 1000 520"></svg></div>
+    <div class="score mono" aria-hidden="true">
+      <div class="card"><small>break out</small><b>no root &middot; no Docker socket &middot; no neighbours</b></div>
+      <div class="card"><small>copy itself</small><b>256 processes &middot; 1 CPU</b></div>
+      <div class="card"><small>blow up</small><b>1 GiB &rarr; OutOfMemory</b></div>
+      <div class="card"><small>gong</small><b>300 s &middot; container removed</b></div>
+    </div>
+    <p class="note">Tested with <b>hostile builds</b>.</p>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <!-- 10 · the bachelor thesis as one building: shared background, three pipeline rooms, one monolith around them -->
+  <section class="scene s10b dark" id="s9" data-label="Bachelor thesis" data-pipe="" aria-label="Bachelor thesis: one pipeline, four questions, shown as a building. The foundation is the shared background, still a proposal: What is a PaaS, our platform, one deployment. Three rooms: Queue by Season, does a deployment run once and never get lost; Build isolation by Jonas, what stops hostile builds; Live switch by Victoria, can we switch without errors. The walls and the roof are the modular monolith by Levent: can the boundaries hold in one process.">
+    <div>
+      <span class="eyebrow-rule" style="margin-inline:auto"></span>
+      <h1 class="h">Bachelor thesis: one pipeline, four questions</h1>
+    </div>
+    <div class="stage10" aria-hidden="true"><svg class="board wide" viewBox="0 0 1100 560"></svg><svg class="board tall" viewBox="0 0 600 840"></svg></div>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <section class="scene s11b dark" id="s10" data-label="Thank you" data-pipe="" aria-label="Thank you. Hakkochi, in a long coat and small round glasses, holds out two pills: a red one labelled Questions and a blue one labelled More questions.">
+    <div class="rain11" aria-hidden="true"></div>
+    <div>
+      <span class="eyebrow-rule" style="margin-inline:auto"></span>
+      <h1 class="h">Thank you</h1>
+    </div>
+    <div class="stage11" aria-hidden="true"></div>
+    <div class="hk" aria-hidden="true"></div>
+  </section>
+
+  <div id="wipe" aria-hidden="true"><i></i><i></i></div>
+
+  <div id="pipe" aria-hidden="true"><span data-step="source">Source</span><i></i><span data-step="build">Build</span><i></i><span data-step="hosting">Hosting</span></div>
+
+  <nav id="controls" aria-label="Presentation controls">
+    <button id="b-prev" aria-label="Previous slide (Left arrow)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="b-play" aria-label="Pause (Space)">
+      <svg class="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>
+      <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7Z"/></svg>
+    </button>
+    <button id="b-next" aria-label="Next slide (Right arrow)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button id="b-replay" aria-label="Replay this slide (R)" title="Replay this slide (R)"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4.2h4.2"/></svg></button>
+    <button id="b-auto" aria-pressed="false" aria-label="Cinema mode (C)" title="Cinema mode: auto-play and hide controls (C)"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 6v12M17 6v12M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></button>
+  </nav>
+  <div id="counter" aria-live="polite"><b id="c-cur">01</b> / <span id="c-tot">01</span></div>
+  <div id="progress" role="presentation"><div id="bar"></div></div>
+</div>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/hakkochi-rig.js"></script>
+<script src="assets/js/side.js"></script>
+<script src="assets/js/costume.js"></script>
+<script src="assets/js/slide4.js"></script>
+<script src="assets/js/slide5.js"></script>
+<script src="assets/js/slide6.js"></script>
+<script src="assets/js/slide7.js"></script>
+<script src="assets/js/slide8.js"></script>
+<script src="assets/js/slide9.js"></script>
+<script src="assets/js/slide10.js"></script>
+<script src="assets/js/slide11.js"></script>
+<script src="assets/js/hakkochi.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

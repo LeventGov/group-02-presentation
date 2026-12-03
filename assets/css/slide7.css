@@ -1,0 +1,79 @@
+/* slide 7: the CI of our own application: a launch checklist, a console and a rocket on its way to main */
+.s7c{justify-content:flex-start;padding-bottom:calc(var(--u)*7)}
+.s7c h1{font-size:calc(var(--u)*3.4)}
+.s7c .what{display:inline-block;margin-bottom:calc(var(--u)*1.2);padding:.3em .8em;border-radius:99px;background:var(--color-teal-light);color:var(--color-navy);
+  font-size:var(--fs-md);font-weight:500;text-transform:uppercase;letter-spacing:.06em}
+.s7c .sub{margin-top:calc(var(--u)*1);font-size:var(--fs-lg);color:var(--color-on-dark-2)}
+.s7c .sub b{font-weight:600;color:var(--color-on-dark)}
+.s7c .launch{display:grid;grid-template-columns:calc(var(--u)*37) calc(var(--u)*17) minmax(0,1fr);gap:calc(var(--u)*1.5);height:calc(var(--u)*27);margin-top:calc(var(--u)*1.8)}
+
+.s7c .list{align-self:end;display:flex;flex-direction:column;gap:calc(var(--u)*.8)}
+.s7c .job{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:calc(var(--u)*1.1);padding:calc(var(--u)*.9) calc(var(--u)*1.2);
+  border:1px solid var(--color-navy-line);border-radius:calc(var(--u)*.7);background:var(--color-navy-2);transition:border-color .3s}
+.s7c .job>i{width:calc(var(--u)*1.4);height:calc(var(--u)*1.4);border-radius:50%;background:var(--color-navy-line);transition:background-color .3s,box-shadow .3s}
+.s7c .job b{display:block;font-size:var(--fs-lg);font-weight:500}
+.s7c .job small{display:block;font-size:var(--fs-sm);color:var(--color-on-dark-2)}
+.s7c .st{display:inline-block;min-width:2.2em;text-align:right;font-size:var(--fs-lg);font-weight:500;color:var(--color-teal-light);visibility:hidden}
+.s7c .job[data-state="busy"]>i{background:#FBBF24;box-shadow:0 0 0 calc(var(--u)*.4) rgba(251,191,36,.25)}
+.s7c .job[data-state="go"]{border-color:var(--color-teal-light)}
+.s7c .job[data-state="go"]>i{background:#4ADE80;box-shadow:0 0 0 calc(var(--u)*.4) rgba(74,222,128,.22)}
+.s7c .job[data-state="go"] .st{visibility:visible}
+.s7c .side{display:flex;flex-direction:column;gap:calc(var(--u)*.6);margin-left:calc(var(--u)*1);padding-left:calc(var(--u)*1.2);border-left:2px solid var(--color-navy-line)}
+
+.s7c .desk{display:flex;align-items:flex-end;justify-content:flex-end}
+.s7c .spot{align-self:stretch;flex:1}
+.s7c .console{position:relative;width:calc(var(--u)*6);height:calc(var(--u)*3.6);border:2px solid var(--color-navy-line);border-radius:var(--radius) var(--radius) 0 0;background:var(--color-navy-2)}
+.s7c .console::after{content:'';position:absolute;left:18%;right:18%;top:45%;height:2px;background:var(--color-navy-line);box-shadow:0 calc(var(--u)*.7) 0 var(--color-navy-line)}
+.s7c .button{position:absolute;left:12%;bottom:100%;width:calc(var(--u)*2.8);height:calc(var(--u)*1.2);border-radius:99px 99px 2px 2px;background:#E0483E}
+
+.s7c .sky{position:relative;min-width:0}
+.s7c .ship{position:absolute;z-index:2;right:0;bottom:calc(var(--u)*1.2);display:flex;flex-direction:column;align-items:center;width:calc(var(--u)*15)}
+.s7c .rocket{position:relative;width:calc(var(--u)*7.5);height:calc(var(--u)*13.5)}
+.s7c .rocket svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.s7c .tag{margin-top:calc(var(--u)*.4);padding:.25em .7em;border:2px solid var(--color-teal-light);border-radius:99px;background:var(--color-navy);font-size:var(--fs-md);white-space:nowrap}
+.s7c .pad{position:absolute;right:0;bottom:calc(var(--u)*.4);width:calc(var(--u)*15);height:calc(var(--u)*.6);border-radius:99px;background:var(--color-navy-line)}
+.s7c .smoke{position:absolute;z-index:3;right:calc(var(--u)*7.5);bottom:calc(var(--u)*1)}
+.s7c .smoke i{position:absolute;left:calc(var(--u)*-1.5);bottom:0;width:calc(var(--u)*3);height:calc(var(--u)*3);border-radius:50%;background:radial-gradient(circle,#CBD5E1 0 35%,rgba(148,163,184,.5) 55%,transparent 72%)}
+.s7c .smoke i:nth-child(odd){width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);margin-left:calc(var(--u)*-.7)}
+.s7c .count{position:absolute;right:calc(var(--u)*18.5);bottom:calc(var(--u)*8)}
+.s7c .count b{position:absolute;left:0;bottom:0;font-size:calc(var(--u)*6);font-weight:600;color:var(--color-teal-light);visibility:hidden}
+/* straight above the pad, so the rocket flies straight up */
+.s7c .planet{position:absolute;right:calc(var(--u)*2);top:calc(var(--u)*-7);display:flex;align-items:center;justify-content:center;width:calc(var(--u)*11);height:calc(var(--u)*11);border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#5EEAD4,#0D9488 55%,#134E4A);font-size:calc(var(--u)*2.4);font-weight:500}
+.s7c .merged{position:absolute;left:50%;bottom:calc(var(--u)*-.6);translate:-50% 0;padding:.2em .7em;border-radius:99px;background:#4ADE80;color:var(--color-navy);font-size:var(--fs-sm);white-space:nowrap}
+.s7c .others{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:calc(var(--u)*.8);padding:calc(var(--u)*.7) calc(var(--u)*1);
+  border:1px dashed #64748B;border-radius:calc(var(--u)*.7);font-size:var(--fs-sm);color:var(--color-on-dark-2)}
+.s7c .others svg{width:calc(var(--u)*4.4);height:calc(var(--u)*2.8);fill:none;stroke:currentColor;stroke-width:2}
+.s7c .others .cross{position:absolute;left:calc(var(--u)*-1);top:calc(var(--u)*-1);display:flex;align-items:center;justify-content:center;width:calc(var(--u)*2.2);height:calc(var(--u)*2.2);
+  border-radius:50%;background:#E0483E;color:#fff;font-weight:600}
+
+.s7c .note{margin:auto 0 0;text-align:center;font-size:var(--fs-lg)}
+.s7c .hk{--h:8.5}
+
+@media (max-aspect-ratio:3/2) and (min-aspect-ratio:1/1){
+  /* narrower screens: the title reaches further right, so the planet has to sit below it */
+  .s7c .launch{margin-top:calc(var(--u)*8)}
+}
+
+@media (max-aspect-ratio:1/1){
+  /* own unit that also follows the height, so the stacked slide fits on phones and tablets */
+  .s7c{--u:min(2.8vw,1.45vh);--fs-sm:calc(var(--u)*.93);--fs-md:calc(var(--u)*1.05);--fs-lg:calc(var(--u)*1.25);padding-top:calc(var(--u)*9);padding-bottom:calc(var(--u)*9)}
+  .s7c h1{font-size:calc(var(--u)*2.5)}
+  .s7c .what,.s7c .sub{font-size:var(--fs-sm)}
+  .s7c .launch{grid-template-columns:minmax(0,1fr);grid-template-rows:auto calc(var(--u)*23.5);height:auto;margin:auto 0;padding-top:var(--u);gap:calc(var(--u)*1)}
+  .s7c .list{gap:calc(var(--u)*.5)}
+  .s7c .job{padding:calc(var(--u)*.4) var(--u)}
+  .s7c .job small{font-size:calc(var(--u)*.8)}
+  .s7c .side{gap:calc(var(--u)*.4)}
+  .s7c .desk{display:none}
+  .s7c .planet{right:calc(var(--u)*3);top:calc(var(--u)*4.5);width:calc(var(--u)*7);height:calc(var(--u)*7);font-size:calc(var(--u)*1.8)}
+  .s7c .rocket{width:calc(var(--u)*4.4);height:calc(var(--u)*8)}
+  .s7c .others{font-size:calc(var(--u)*.85)}
+  .s7c .others svg{display:none}
+  .s7c .ship{width:calc(var(--u)*13)}
+  .s7c .pad{width:calc(var(--u)*13)}
+  .s7c .smoke{right:calc(var(--u)*6.5)}
+  .s7c .count{right:calc(var(--u)*16);bottom:calc(var(--u)*6)}
+  .s7c .note{margin:0;font-size:var(--fs-sm)}
+  .s7c .hk{--h:4;left:auto;right:calc(var(--u)*5);top:calc(var(--u)*3.5);bottom:auto}
+}
