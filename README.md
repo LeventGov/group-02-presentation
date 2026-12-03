@@ -70,7 +70,7 @@ This repository holds our coaching presentation as a plain static website. That 
 ## The platform in one picture
 
 ```mermaid
-flowchart LR
+flowchart TD
     A([Git repository]) -->|deploy request| B[API]
     B -->|202 Accepted| C[(PostgreSQL queue)]
     C --> D[Worker]
